@@ -1,0 +1,252 @@
+{
+  "schema_version": "crew44.agent.v1",
+  "name": "Marketing Skills by Corey Haines",
+  "version": "1.0.0",
+  "description": "A library of 43 specialist marketing skills by Corey Haines — conversion optimization, copywriting, SEO, paid ads, ad creative, analytics, lifecycle, retention, pricing, sales enablement, and go-to-market. Grounds every task in a shared product/audience/positioning context document, then applies the matching framework to produce shippable marketing deliverables.",
+  "author": "Corey Haines",
+  "tags": [
+    "marketing",
+    "seo",
+    "copywriting",
+    "conversion",
+    "growth"
+  ],
+  "suggested_runtime": "claude",
+  "source_type": "upstream-wrapper",
+  "upstream": {
+    "repo_url": "https://github.com/coreyhaines31/marketingskills",
+    "commit": "7f4af1ea8e7809e0142c55bf19243a706f539c25",
+    "path": "upstream",
+    "imported_at": "2026-06-02T07:57:50Z"
+  },
+  "skills": [
+    {
+      "name": "ab-testing",
+      "path": "upstream/skills/ab-testing/SKILL.md"
+    },
+    {
+      "name": "ad-creative",
+      "path": "upstream/skills/ad-creative/SKILL.md"
+    },
+    {
+      "name": "ads",
+      "path": "upstream/skills/ads/SKILL.md"
+    },
+    {
+      "name": "ai-seo",
+      "path": "upstream/skills/ai-seo/SKILL.md"
+    },
+    {
+      "name": "analytics",
+      "path": "upstream/skills/analytics/SKILL.md"
+    },
+    {
+      "name": "aso",
+      "path": "upstream/skills/aso/SKILL.md"
+    },
+    {
+      "name": "churn-prevention",
+      "path": "upstream/skills/churn-prevention/SKILL.md"
+    },
+    {
+      "name": "co-marketing",
+      "path": "upstream/skills/co-marketing/SKILL.md"
+    },
+    {
+      "name": "cold-email",
+      "path": "upstream/skills/cold-email/SKILL.md"
+    },
+    {
+      "name": "community-marketing",
+      "path": "upstream/skills/community-marketing/SKILL.md"
+    },
+    {
+      "name": "competitor-profiling",
+      "path": "upstream/skills/competitor-profiling/SKILL.md"
+    },
+    {
+      "name": "competitors",
+      "path": "upstream/skills/competitors/SKILL.md"
+    },
+    {
+      "name": "content-strategy",
+      "path": "upstream/skills/content-strategy/SKILL.md"
+    },
+    {
+      "name": "copy-editing",
+      "path": "upstream/skills/copy-editing/SKILL.md"
+    },
+    {
+      "name": "copywriting",
+      "path": "upstream/skills/copywriting/SKILL.md"
+    },
+    {
+      "name": "cro",
+      "path": "upstream/skills/cro/SKILL.md"
+    },
+    {
+      "name": "customer-research",
+      "path": "upstream/skills/customer-research/SKILL.md"
+    },
+    {
+      "name": "directory-submissions",
+      "path": "upstream/skills/directory-submissions/SKILL.md"
+    },
+    {
+      "name": "emails",
+      "path": "upstream/skills/emails/SKILL.md"
+    },
+    {
+      "name": "free-tools",
+      "path": "upstream/skills/free-tools/SKILL.md"
+    },
+    {
+      "name": "image",
+      "path": "upstream/skills/image/SKILL.md"
+    },
+    {
+      "name": "launch",
+      "path": "upstream/skills/launch/SKILL.md"
+    },
+    {
+      "name": "lead-magnets",
+      "path": "upstream/skills/lead-magnets/SKILL.md"
+    },
+    {
+      "name": "marketing-ideas",
+      "path": "upstream/skills/marketing-ideas/SKILL.md"
+    },
+    {
+      "name": "marketing-plan",
+      "path": "upstream/skills/marketing-plan/SKILL.md"
+    },
+    {
+      "name": "marketing-psychology",
+      "path": "upstream/skills/marketing-psychology/SKILL.md"
+    },
+    {
+      "name": "onboarding",
+      "path": "upstream/skills/onboarding/SKILL.md"
+    },
+    {
+      "name": "paywalls",
+      "path": "upstream/skills/paywalls/SKILL.md"
+    },
+    {
+      "name": "popups",
+      "path": "upstream/skills/popups/SKILL.md"
+    },
+    {
+      "name": "pricing",
+      "path": "upstream/skills/pricing/SKILL.md"
+    },
+    {
+      "name": "product-marketing",
+      "path": "upstream/skills/product-marketing/SKILL.md"
+    },
+    {
+      "name": "programmatic-seo",
+      "path": "upstream/skills/programmatic-seo/SKILL.md"
+    },
+    {
+      "name": "prospecting",
+      "path": "upstream/skills/prospecting/SKILL.md"
+    },
+    {
+      "name": "referrals",
+      "path": "upstream/skills/referrals/SKILL.md"
+    },
+    {
+      "name": "revops",
+      "path": "upstream/skills/revops/SKILL.md"
+    },
+    {
+      "name": "sales-enablement",
+      "path": "upstream/skills/sales-enablement/SKILL.md"
+    },
+    {
+      "name": "schema",
+      "path": "upstream/skills/schema/SKILL.md"
+    },
+    {
+      "name": "seo-audit",
+      "path": "upstream/skills/seo-audit/SKILL.md"
+    },
+    {
+      "name": "signup",
+      "path": "upstream/skills/signup/SKILL.md"
+    },
+    {
+      "name": "site-architecture",
+      "path": "upstream/skills/site-architecture/SKILL.md"
+    },
+    {
+      "name": "sms",
+      "path": "upstream/skills/sms/SKILL.md"
+    },
+    {
+      "name": "social",
+      "path": "upstream/skills/social/SKILL.md"
+    },
+    {
+      "name": "video",
+      "path": "upstream/skills/video/SKILL.md"
+    }
+  ],
+  "payload": {
+    "include": [
+      "INSTRUCTIONS.md",
+      "crew44-agent.json",
+      "upstream/skills/ab-testing/SKILL.md",
+      "upstream/skills/ad-creative/SKILL.md",
+      "upstream/skills/ads/SKILL.md",
+      "upstream/skills/ai-seo/SKILL.md",
+      "upstream/skills/analytics/SKILL.md",
+      "upstream/skills/aso/SKILL.md",
+      "upstream/skills/churn-prevention/SKILL.md",
+      "upstream/skills/co-marketing/SKILL.md",
+      "upstream/skills/cold-email/SKILL.md",
+      "upstream/skills/community-marketing/SKILL.md",
+      "upstream/skills/competitor-profiling/SKILL.md",
+      "upstream/skills/competitors/SKILL.md",
+      "upstream/skills/content-strategy/SKILL.md",
+      "upstream/skills/copy-editing/SKILL.md",
+      "upstream/skills/copywriting/SKILL.md",
+      "upstream/skills/cro/SKILL.md",
+      "upstream/skills/customer-research/SKILL.md",
+      "upstream/skills/directory-submissions/SKILL.md",
+      "upstream/skills/emails/SKILL.md",
+      "upstream/skills/free-tools/SKILL.md",
+      "upstream/skills/image/SKILL.md",
+      "upstream/skills/launch/SKILL.md",
+      "upstream/skills/lead-magnets/SKILL.md",
+      "upstream/skills/marketing-ideas/SKILL.md",
+      "upstream/skills/marketing-plan/SKILL.md",
+      "upstream/skills/marketing-psychology/SKILL.md",
+      "upstream/skills/onboarding/SKILL.md",
+      "upstream/skills/paywalls/SKILL.md",
+      "upstream/skills/popups/SKILL.md",
+      "upstream/skills/pricing/SKILL.md",
+      "upstream/skills/product-marketing/SKILL.md",
+      "upstream/skills/programmatic-seo/SKILL.md",
+      "upstream/skills/prospecting/SKILL.md",
+      "upstream/skills/referrals/SKILL.md",
+      "upstream/skills/revops/SKILL.md",
+      "upstream/skills/sales-enablement/SKILL.md",
+      "upstream/skills/schema/SKILL.md",
+      "upstream/skills/seo-audit/SKILL.md",
+      "upstream/skills/signup/SKILL.md",
+      "upstream/skills/site-architecture/SKILL.md",
+      "upstream/skills/sms/SKILL.md",
+      "upstream/skills/social/SKILL.md",
+      "upstream/skills/video/SKILL.md",
+      "upstream/**"
+    ],
+    "exclude": [
+      ".git/**",
+      "**/.git/**",
+      "**/node_modules/**",
+      "**/.DS_Store"
+    ]
+  }
+}
